@@ -62,10 +62,11 @@ A really short version of an overview for the RESTful Web API could be:
 
 :pencil2: *Write your description here*
 
-The **Habit Tracker Web API** offers an interface for storing and managing habit-related data for personal routines (for example daily study, exercise, or hydration). The API’s main functionality is to maintain a consistent record of habits, completion logs, and reminder configurations, and to expose this data so that clients can reliably retrieve progress information such as current and longest streaks.
+Nowadays life is fast, and it’s easy to lose track of routines like studying, exercising, or drinking enough water. When progress is not visible, people often stop after a few days. To help with this, we are building a **Habit Tracker Web API**.
 
-The API is intended to be one component inside a larger ecosystem. It focuses on persistent storage and a clean HTTP interface, while other components can use it to provide additional functionality. For example, a separate client can present a user interface, and an automated background component can trigger reminders or generate summaries by consuming the API. The initial scope of this project focuses on two core capabilities, **reminders** and **streak** tracking, while leaving optional features such as rewards or progress sharing as possible future extensions.
+The Habit Tracker Web API provides a simple interface to store and manage habit data. It keeps a clear record of habits, completion logs (when a habit was done), and reminder settings. Using this data, the API can return progress information such as the current streak and longest streak for each habit.
 
+The API is only one part of a larger system. In a realistic setup, a separate web client would use the API to show the user interface, and an automated background service could use the API to trigger reminders or create summaries. For this project, we focus mainly on two features: reminders and streak tracking. Other features like rewards or sharing progress can be added later as optional extensions.
 
 ## Main concepts and relations
 <details>
