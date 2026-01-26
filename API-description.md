@@ -136,8 +136,8 @@ Habitify's REST API tracks and manages habits with resources like habits, notes,
 **Key resources:**
 
 - Habits: Used to  list all habits, get specific habit
--- Status: Used to get and change the status of specific the habit
--- Logs: Used to get, delete, add habit logs
+   - Status: Used to get and change the status of specific the habit
+   - Logs: Used to get, delete, add habit logs
 - Journal: Used to get filtered list of habits
 - Notes: You can add, get, and delete notes from habits
 - Actions: Used to get, create, update and delete actions        
