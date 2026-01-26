@@ -120,17 +120,27 @@ Describe at least one client and one service that could use your Web API. You mu
 
 ---
 
-### Client Desciription
+### Client: Habit Tracking Web Application
 
-The primary client of the Habit Tracking API can manage the daily habits of the user. After authentication, client can list user's habit through the API, using GET request.
+The primary client of the Habit Tracking API can manage the daily habits of the user. After authentication, the client can list a user's habits through the API, using a GET request.
 
-When a user wants to create a new habit, the the client sends a request to the API to create a habit. Each day, the user marks habits as completed. The client also queries streak information provided by the API to display current streaks for each habits.
+When a user wants to create a new habit, the client sends a request to the API to create a habit. Each day, the user marks habits as completed. The client also queries streak information provided by the API to display current streaks for each habits.
 
 **Example API interactions**
-* `POST /habits` -> create habits
-* `GET /habits` -> list habits
-* `POST /habits/habit_id/check` -> mark habit done
-* `GET /habits/habit_id/streak` -> show streak
+- `POST /users/{user_id}/habits`            -> create a habit for a user
+- `GET  /users/{user_id}/habits`            -> list all habits for a user
+- `POST /users/{user_id}/habits/{habit_id}/checkins` -> mark a habit as completed for the day
+- `GET  /users/{user_id}/habits/{habit_id}/streak`   -> retrieve current and longest streak
+
+### Service: Automated Reminder and Analytics
+
+This service is a backend component that operates without direct user interaction. Its purpose is to generate habit reminders and compute usage analytics by consuming the Habit Tracking API.
+
+The service creates scheduled requests to retrieve active habits and evaluate daily completion status. If no completion is recorded for a habit on the current day, the service sends a notification. For analytics, the service consumes historical completion and streak data to compute some metrics, such as completion rates and average streak lengths, to send emails to the user every week/month, for example, to reflect on the weekly/monthly progress.
+
+**Example API interactions**
+- `GET  /users/{user_id}/habits`            -> list all habits for a user
+- `GET  /users/{user_id}/habits/{habit_id}/streak`   -> retrieve current and longest streak
 
 
 
