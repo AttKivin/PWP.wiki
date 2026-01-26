@@ -68,19 +68,6 @@ The Habit Tracker Web API provides a simple interface to store and manage habit 
 
 The API is only one part of a larger system. In a realistic setup, a separate web client would use the API to show the user interface, and an automated background service could use the API to trigger reminders or create summaries. For this project, we focus mainly on two features: reminders and streak tracking. Other features like rewards or sharing progress can be added later as optional extensions.
 
-classDiagram
-  class User
-  class Habit
-  class CompletionRecord
-  class Reminder
-  class Notification
-
-  User "1" --> "0..*" Habit : owns
-  Habit "1" --> "0..*" CompletionRecord : has
-  Habit "1" --> "0..*" Reminder : has
-  Reminder "1" --> "0..*" Notification : triggers
-
-  note for Habit "Streak (current/longest) is computed from CompletionRecords"
 
 ## Main concepts and relations
 <details>
