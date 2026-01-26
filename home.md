@@ -4,7 +4,7 @@
 |Hatem ElKharashy|          |                 
 |Aleem Ud Din|          |                
 |Atte Kiviniemi|          |                   
-|Author 4 name|          |                               
+|Abdulmomen Ghalkha|          |                               
 |Evaluation mode |       |
 |API repo|               |
 |Client Repo|            |
