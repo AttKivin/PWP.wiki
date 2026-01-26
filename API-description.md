@@ -117,7 +117,17 @@ Describe at least one client and one service that could use your Web API. You mu
 
 ---
 
-:pencil2: *Write your text here*
+### Client Desciription
+
+The primary client of the Habit Tracking API can manage the daily habits of the user. After authentication, client can list user's habit through the API, using GET request.
+
+When a user wants to create a new habit, the the client sends a request to the API to create a habit. Each day, the user marks habits as completed. The client also queries streak information provided by the API to display current streaks for each habits.
+
+**Example API interactions**
+* `POST /habits` -> create habits
+* `GET /habits` -> list habits
+* `POST /habits/habit_id/check` -> mark habit done
+* `GET /habits/habit_id/streak` -> show streak
 
 
 
