@@ -201,10 +201,10 @@ Habitify's REST API tracks and manages habits with resources like habits, notes,
 
 
 # Resources allocation
-|**Task** | **Student**|**Estimated time**|
+|**Task** | **Student**|**Estimated time [Hours]**|
 |:------: |:----------:|:----------------:|
 |||| 
 |||| 
-|||| 
+|Writing API uses|Abdulmomen Ghalkha|2| 
 |||| 
 |||| 
