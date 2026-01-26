@@ -131,9 +131,9 @@ The purpose of this task is to get more familiar with what an API is. This will 
 
 ### Habitify (API documentation: https://docs.habitify.me/)
 
-Habitify's REST API tracks and manages habits with resources like habits, notes, actions, and journal. It is organized aound predictable URLs, JSON respones, standard HTTP codes and nouns.
+Habitify's REST API tracks and manages habits with resources like habits, notes, actions, and journal. It is organized around predictable URLs, JSON responses, standard HTTP codes and nouns.
 
-**Key rescources:**
+**Key resources:**
 
 - Habits: Used to  list all habits, get specific habit
 -- Status: Used to get and change the status of specific the habit
@@ -146,13 +146,13 @@ Habitify's REST API tracks and manages habits with resources like habits, notes,
 
 - Get list habits (GET /habits): returns array of habits
 - Get status (GET /status/:habit_id): returns status of specific habit (in_progress, completed, skipped, none, failed)
-- Add progress (POST /logs/:habit_id): Marks habits as successed
+- Add progress (POST /logs/:habit_id): Marks habits as succeeded
 - Update action (PUT actions/:habit_id/:action_id): Update action from a specific habit
 - Delete notes (DELETE /notes/:habit_id): Delete all notes from a specific habit
 
 **Classification:** CRUD REST, It has resource nouns like /habits/:habit_id and /logs/:habit_id with HTTP CRUD operations. It supports GET for example listing details, and status, POST for adding habits, actions and notes, PUT for updating status and actions, and DELETE for removing notes, logs, and actions.
 
-**Client:** Habitify is its own personilized habit tracker application that allows users to track their everyday routines. It has desktop, mobile and smart watch application uses limited functionality of the API. It shows habits filtering them for today with target_date=today, it shows all habits for that day with GET /journal. It shows completed and habits inprogress with check status (GET /status/:habit_id).
+**Client:** Habitify is its own personalized habit tracker application that allows users to track their everyday routines. It has desktop, mobile and smart watch application uses limited functionality of the API. It shows habits filtering them for today with target_date=today, it shows all habits for that day with GET /journal. It shows completed and habits in progress with check status (GET /status/:habit_id).
 
 
 
