@@ -62,7 +62,9 @@ A really short version of an overview for the RESTful Web API could be:
 
 :pencil2: *Write your description here*
 
-Hello, Aleem
+The **Habit Tracker Web API** offers an interface for storing and managing habit-related data for personal routines (for example daily study, exercise, or hydration). The API’s main functionality is to maintain a consistent record of habits, completion logs, and reminder configurations, and to expose this data so that clients can reliably retrieve progress information such as current and longest streaks.
+
+The API is intended to be one component inside a larger ecosystem. It focuses on persistent storage and a clean HTTP interface, while other components can use it to provide additional functionality. For example, a separate client can present a user interface, and an automated background component can trigger reminders or generate summaries by consuming the API. The initial scope of this project focuses on two core capabilities, **reminders** and **streak** tracking, while leaving optional features such as rewards or progress sharing as possible future extensions.
 
 
 ## Main concepts and relations
