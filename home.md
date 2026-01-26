@@ -3,7 +3,7 @@
 |**Project title** |     |                       
 |Hatem ElKharashy|          |                 
 |Aleem Ud Din|          |                
-|Author 3 name|          |                   
+|Atte Kiviniemi|          |                   
 |Author 4 name|          |                               
 |Evaluation mode |       |
 |API repo|               |
