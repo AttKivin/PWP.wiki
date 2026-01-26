@@ -2,7 +2,7 @@
 |:--------------------------------------: |:----                      
 |**Project title** |     |                       
 |Hatem ElKharashy|          |                 
-|Author 2 name|          |                
+|Aleem Ud Din|          |                
 |Author 3 name|          |                   
 |Author 4 name|          |                               
 |Evaluation mode |       |
