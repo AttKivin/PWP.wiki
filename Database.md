@@ -77,14 +77,40 @@ For this section you can use a visual tool to generate a diagram. Be sure that t
 
 ---
 
-:pencil2: *The table can have the following structure*
+:pencil2: *User Table*
 
 |**Name** | **Type**|**Restrictions**|**Description**|**Characteristics** | **Relations**|
 |:------: |:-------:|:--------------:|:-------------:|:-----------------: |:--------:|
-|Name of the attribute|Attribute type|Values that the type can take|Description of the attribute|Uniquenes, default...| keys and foreign keys|
-||||||| 
-||||||| 
-||||||| 
+|id|int|not null|id of the user|unique| primary key |
+|first_name|string(64)|Alphabetic (a to z)(A to Z) and not null|User's first name|default| N/A |
+|last_name|string(64)|Alphabetic (a to z)(A to Z) and not null|User's last name|default| N/A |
+|email|string(128)|a valid email address format|User's email|unique| N/A |
+|creation_date|dateTime|time stamp|Date of creation of user's account|default| N/A |
+
+:pencil2: *Habit Table*
+|**Name** | **Type**|**Restrictions**|**Description**|**Characteristics** | **Relations**|
+|:------: |:-------:|:--------------:|:-------------:|:-----------------: |:--------:|
+|id|int|not null|id of the habit|unique| primary key |
+|user_id|int|not null|id of the user owning the habit|unique| foreign key |
+|name|string(64)|Alphabetic (a to z)(A to Z) and not null|Habit's name|default| N/A |
+|active|boolean|true or false|indicates whether this habit is being tracked or not|default| N/A |
+|creation_date|dateTime|time stamp|Date of creation of the habit|default| N/A |
+
+:pencil2: *Reminder Table*
+|**Name** | **Type**|**Restrictions**|**Description**|**Characteristics** | **Relations**|
+|:------: |:-------:|:--------------:|:-------------:|:-----------------: |:--------:|
+|id|int|not null|id of the reminder|unique| primary key |
+|habit_id|int|not null|id of the habit |unique| foreign key |
+|reminded_time|time|valid time|Time of the day for which reminder needed to be set|default| N/A |
+|creation_date|dateTime|time stamp|Date of creation of the reminder|default| N/A |
+
+:pencil2: *Tracking Table*
+|**Name** | **Type**|**Restrictions**|**Description**|**Characteristics** | **Relations**|
+|:------: |:-------:|:--------------:|:-------------:|:-----------------: |:--------:|
+|id|int|not null|id of the tracker|unique| primary key |
+|habit_id|int|not null|id of the habit being tracked |unique| foreign key |
+|log_time|dateTime|time stamp|when the user has completed an instance of the habit|default| N/A |
+
 
 :pencil2: *Do not forget to include a diagram presenting the relations*
 
