@@ -113,8 +113,8 @@ For this section you can use a visual tool to generate a diagram. Be sure that t
 
 
 :pencil2: *Habit Hub Diagram*
-![habithub](https://github.com/user-attachments/assets/3f9ef67d-261c-4a43-a4a7-0d4668423c66)
 
+<img width="2475" height="1022" alt="habithub" src="https://github.com/user-attachments/assets/2cfbaec3-adbe-4d67-8a73-21f47f2f87a2" />
 
 ---
 
