@@ -112,7 +112,9 @@ For this section you can use a visual tool to generate a diagram. Be sure that t
 |log_time|dateTime|time stamp|when the user has completed an instance of the habit|default| N/A |
 
 
-:pencil2: *Do not forget to include a diagram presenting the relations*
+:pencil2: *Habit Hub Diagram*
+![habithub](https://github.com/user-attachments/assets/3f9ef67d-261c-4a43-a4a7-0d4668423c66)
+
 
 ---
 
