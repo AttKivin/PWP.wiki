@@ -310,7 +310,14 @@ Explain your authentication scheme here. Describe the authentication requirement
 
 ---
 
-:pencil2: *Write your text here*
+We implemented a simple API key–based authentication mechanism to secure the API. Authentication is handled using a custom `require_api_key` decorator. This decorator checks every incoming request for an `X-API-KEY` header and compares it to a predefined server-side API key.
+
+If the header is missing or the key is incorrect, the API returns a `401 Unauthorized` error and the request is rejected. This ensures that only authorized clients can access the API.
+
+The `require_api_key` decorator is applied to all resource endpoints (`User`, `Habit`, `Reminder`, and `Tracking`) and to all HTTP methods (`GET`, `POST`, `PUT`, `DELETE`). As a result, no API operation can be performed without providing a valid API key.
+
+At the moment, the API key is statically defined for simplicity. In a real-world scenario, API keys could be generated per user and distributed securely during user registration or through an admin-controlled key management system.
+
 
 ---
 
