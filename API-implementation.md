@@ -139,7 +139,12 @@ In this section it is your responsibility that your API handles requests correct
 </details>
 
 ---
-:pencil2: *Most important part of this section is completing the implementation. Write down here a short reflection on which are the main errors you have solved thanks to the functional tests.*
+The repo uses **Pytest** to run tests on the project. Pytest is a third party module that can be installed from pip. The setup is simple, first a fixture is created and then several test functions are implemented to test different parts of the code. Those test functions take the fixture as an argument, and this is how Pytests knows which functions to run for tests. Instead of implementing the **fixture** in the test files, a separate file called **conftest** is used to define the fixtures. Those fixtures are automatically shared between test files.
+All the test files are under **_tests_** directory, and by running the following command **Pytest** will run all the tests and collect the coverage data
+
+`python3 -m pytest --cov=habithiub`
+
+The tests
 
 ---
 
