@@ -324,7 +324,25 @@ Explain your caching decisions here. Include an explanation for every GET method
 
 ---
 
-:pencil2: *Write your text here*
+The API uses Flask-caching with FileSystemCache. No explicit timeout is configured, so the default timeout of 5 minutes applies to all responses, which is reasonable balance for habit API data that changes infrequently. 
+
+GET Endpoint | What is cached | Why
+-- | -- | --
+GET `/api/users/` | Full user list | Avoids full table scan on every read
+GET `/api/users/<user>/` | Single user profile | Stable between edits
+GET `/api/users/<user>/habits/` | User's habit list | Most frequently read endpoint in the app
+GET `/api/users/<user>/habits/<habit>/` | Single habit | Read far more often than modified
+GET `/api/users/<user>/habits/<habit>/reminders/` | Reminder list | Set once, rarely changed
+GET `/api/users/<user>/habits/<habit>/reminders/<reminder>/` | Single reminder | Near-immutable after creation
+GET `/api/users/<user>/habits/<habit>/tracking/` | Tracking log list | Read-heavy, e.g. for progress views
+GET `/api/users/<user>/habits/<habit>/tracking/<tracking>/` | Single log entry | Never modified after creation
+
+Cache is invalidated immediately on every modification with _clear_cache() helpers:
+
+- PUT clears item and collection, which is called after commit
+- DELETE clears item and collection cache, which is called before deletion so url_for() can still build the collection URL from the live object
+- POST clears collection cache only (no them cache exists yet for a new resource)
+
 
 ---
 
