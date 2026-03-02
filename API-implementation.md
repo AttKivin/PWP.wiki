@@ -276,10 +276,9 @@ The user schema requires `first_name`, `last_name`, and `email` as non-empty str
 
 The habit schema requires a `name` field and allows an optional `active` boolean field to support partial updates.
 
-The reminder schema requires a `reminded_time` string, which is further validated in the model to ensure it follows the `HH:MM` 24-hour format.
+The reminder schema requires `reminded_time` as a string, an additional validation is done in the model to enforce the `HH:MM` 24-hour format.
 
-The tracking schema requires a `log_time` field that follows the ISO 8601 `date-time` format. These schemas provide a clear and strict contract for input validation and help catch invalid data before it is processed by the application.
-
+The tracking schema requires `log_time` as a string with `date-time` format, and the model parses it to ensure it is a valid timestamp. 
 
 ---
 
