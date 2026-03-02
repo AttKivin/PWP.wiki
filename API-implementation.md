@@ -336,7 +336,7 @@ At the moment, the API key is statically defined for simplicity. In a real-world
 # Resources allocation
 |**Task** | **Student**|**Estimated time**|
 |:------: |:----------:|:----------------:|
-|||| 
+|Implemented API Key authentication, JSON Schema validation for all resources, ORM models with relationships, serialization/deserialization, scripts(check_db/seed_db) and relevant Wiki Document Update|Aleem Ud Din|14-16 Hours| 
 |||| 
 |||| 
 |||| 
