@@ -54,10 +54,16 @@ A list of all resourcess. Each resource should include its URL, a short descript
 
 :pencil2: *List your resources here. You can use the table below for listing resources. You can also list unimplemented resources if you think they are worth mentioning*
 
-|  Resource name       | Resource url | Resource description | Supported Methods    | Implemented |
-|:-------------------: |:------------:|:--------------------:|:--------------------:|:-----------:|
-|Resource Name 1       |              |                      |                      |             |
-|Resource Name 2       |              |                      |                      |             |
+| Resource name        | Resource url                                                                 | Resource description                                              | Supported Methods        | Implemented |
+|:--------------------:|:-----------------------------------------------------------------------------:|:------------------------------------------------------------------:|:------------------------:|:-----------:|
+| UserCollection       | `/users/`                                                                    | Collection of all users. Allows listing users and creating a new user. | GET, POST               | Yes         |
+| UserItem             | `/users/<user:user>/`                                                         | A single user resource. Allows retrieving, updating, and deleting a user. | GET, PUT, DELETE        | Yes         |
+| HabitCollection      | `/users/<user:user>/habits/`                                                  | Collection of habits belonging to a specific user.                | GET, POST               | Yes         |
+| HabitItem            | `/users/<user:user>/habits/<int:habit_id>/`                                  | A single habit belonging to a specific user.                      | GET, PUT, DELETE        | Partially*  |
+| ReminderCollection   | `/users/<user:user>/habits/<int:habit_id>/reminders/`                        | Collection of reminders belonging to a specific habit.            | GET, POST               | Yes         |
+| ReminderItem         | `/users/<user:user>/habits/<int:habit_id>/reminders/<int:reminder_id>/`      | A single reminder belonging to a specific habit.                  | GET, PUT, DELETE        | Yes         |
+| TrackingCollection   | `/users/<user:user>/habits/<int:habit_id>/tracking/`                         | Collection of tracking entries belonging to a specific habit.     | GET, POST               | Yes         |
+| TrackingItem         | `/users/<user:user>/habits/<int:habit_id>/trackings/<int:tracking_id>/`      | A single tracking entry belonging to a specific habit.            | GET, PUT, DELETE        | Yes         |
 
 ---
 
