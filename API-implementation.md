@@ -144,7 +144,10 @@ All the test files are under **_tests_** directory, and by running the following
 
 `python3 -m pytest --cov=habithiub`
 
-The tests
+The tests are split into three files:
+* test_db : Tests the creation of the database and filling it with some data. The target here is to make sure that data are added into the database correctly. The tests focus on creating a single object of each model and inserting it in the database. There is also a separate test function that adds multiple entries in the database
+* test_entries : Tests in this file work on **Resources**. Each function will create an HTTP request and check the response from the web application. The test functions mainly checks for the response code and the json object
+* test_validation : Tests in this file make sure that **schemas** work as expected. That is when a valid json object is created and passed to the validate function, the schema will not raise an error.
 
 ---
 
