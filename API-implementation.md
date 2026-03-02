@@ -220,11 +220,20 @@ class UserCollection(Resource):
 - Delete anexisting resource.
 
 ## Statelessness
-- Statelessness refers to the fact that the  server doesn't store client state.
-- Each request contains all necessary information to process it, and therefore sending the same request would give the same result.
+- Statelessness refers to the fact that the server doesn't store client state.
+- Each request contains all the necessary information to process it, and therefore sending the same request would give the same result.
 
 **Example:**
-The request `GET /users/1/habits/5/` contains all information to process it. The method `GET`, the user id `1`, and the habit id `5`. Sending the request more than once would result in the same response.
+The request `GET /users/1/habits/5/` contains all the information to process it. The method `GET`, the user id `1`, and the habit id `5`. Sending the request more than once would result in the same response.
+
+
+## Connectedness
+The connectedness property means that resources provide links to related resources and allow the clients to navigate through the representations they recieve. So each response would include hyperlinks that provide guidance to clients on possible actions. 
+At the moment, our design doesn't fully support a connectedness property, but we try to mimic it by providing both:
+- Hierarchical URI design, so resources are connected in a clear structure User->Habit->Reminder or Tracking.
+- Providing location headers when a new resource is created: `return Response(status=201, headers={"Location": location})`.
+
+However, we still don't employ hypermedia and hence following REST principles is still limited, but it is in our plan to utilize hypermedia in the next deliverable.
 
 ---
 
