@@ -55,7 +55,7 @@ A list of all resourcess. Each resource should include its URL, a short descript
 :pencil2: *List your resources here. You can use the table below for listing resources. You can also list unimplemented resources if you think they are worth mentioning*
 
 | Resource name        | Resource url                                                                 | Resource description                                              | Supported Methods        | Implemented |
-|:--------------------:|:-----------------------------------------------------------------------------:|:------------------------------------------------------------------:|:------------------------:|:-----------:|
+|:--------------------:|:--------------------------------------------------:|:-------------------------------:|:------------------------:|:-----------:|
 | UserCollection       | `/users/`                                                                    | Collection of all users. Allows listing users and creating a new user. | GET, POST               | Yes         |
 | UserItem             | `/users/<user:user>/`                                                         | A single user resource. Allows retrieving, updating, and deleting a user. | GET, PUT, DELETE        | Yes         |
 | HabitCollection      | `/users/<user:user>/habits/`                                                  | Collection of habits belonging to a specific user.                | GET, POST               | Yes         |
