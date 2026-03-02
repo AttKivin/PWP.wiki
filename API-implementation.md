@@ -274,9 +274,10 @@ We used JSON Schema to validate the request bodies for the main API resources: `
 
 The user schema requires `first_name`, `last_name`, and `email` as non-empty strings, with length limits applied. The email field uses the built-in `email` format to ensure a valid email structure.
 
-The habit schema requires a `name` field and allows an optional `active` boolean field to support partial updates.
+The habit schema requires a `name` field and allows an optional `active` boolean field.
 
 The reminder schema requires `reminded_time` as a string, an additional validation is done in the model to enforce the `HH:MM` 24-hour format. 
+
 The tracking schema requires `log_time` as a string using the `date-time` format. The model then parses the value to ensure it represents a valid timestamp before storing it. These schemas provide a clear and strict contract for input validation and help catch invalid data before it is processed by the application.
 
 
