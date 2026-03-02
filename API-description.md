@@ -208,4 +208,4 @@ Habitify's REST API tracks and manages habits with resources like habits, notes,
 |API Overview|Aleem Ud Din|2| 
 |Writing API uses|Abdulmomen Ghalkha|2| 
 |Habitify API|Atte Kiviniemi|3| 
-|||| 
+|Updating Wiki and creating diagram. Also worked on pitching the idea and overall api use cases|Hatem ElKharashy|3| 
