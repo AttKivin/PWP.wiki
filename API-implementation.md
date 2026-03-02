@@ -64,73 +64,7 @@ A list of all resourcess. Each resource should include its URL, a short descript
 | TrackingCollection   | `/users/<user:user>/habits/<int:habit_id>/tracking/`                         | Collection of tracking entries belonging to a specific habit.     | GET, POST               | Yes         |
 | TrackingItem         | `/users/<user:user>/habits/<int:habit_id>/trackings/<int:tracking_id>/`      | A single tracking entry belonging to a specific habit.            | GET, PUT, DELETE        | Yes         |
 
-## Addressability
 
-Addressability means that every interesting aspect in our system is exposed through a unifor resource identifier (URI).
-
-Our API design achieves full addressability:
-
-- Each user is uniquely addressable:  
-  `/users/1/`
-- Each habit is uniquely addressable within the context of a user:  
-  `/users/1/habits/5/`
-- Each reminder:  
-  `/users/1/habits/5/reminders/2/`
-- Each tracking entry:  
-  `/users/1/habits/5/trackings/3/`
-
-## Uniform Interface
-
-The API follows REST principles by using HTTP methods with resources.
-
-### GET
-- Retrieves a representation of a resource.
-**Example:**
-<pre>
-python
-def get(self, user, habit_id):
-    return habit.serialize(), 200
-</pre>
-
-
-### POST
-- Creates a new resource within a collection.
-**Example:**
-<pre>
-class UserCollection(Resource):
-
-    def get(self):
-        response_data = [user.serialize() for user in User.query.all()]
-        return response_data
-
-    def post(self):
-        if not request.json:
-            raise UnsupportedMediaType
-        try:
-            validate(request.json, User.json_schema())
-        except ValidationError as e:
-            raise BadRequest(description=str(e))
-
-        user = User()
-        ...
-        location = api.url_for(UserItem, user=user)
-        return Response(status=201, headers={"Location": location})
-
-</pre>
-
-### PUT
-- Update an existing resource.
-
-
-### DELETE
-- Delete anexisting resource.
-
-## Statelessness
-- Statelessness refers to the fact that the  server doesn't store client state.
-- Each request contains all necessary information to process it, and therefore sending the same request would give the same result.
-
-**Example:**
-The request `GET /users/1/habits/5/` contains all information to process it. The method `GET`, the user id `1`, and the habit id `5`. Sending the request more than once would result in the same response.
 
 ---
 
@@ -224,7 +158,73 @@ Explain briefly how your API meets REST principles. Focus specially in presentin
 
 ---
 
-:pencil2: *Write your text here*
+## Addressability
+
+Addressability means that every interesting aspect in our system is exposed through a unifor resource identifier (URI).
+
+Our API design achieves full addressability:
+
+- Each user is uniquely addressable:  
+  `/users/1/`
+- Each habit is uniquely addressable within the context of a user:  
+  `/users/1/habits/5/`
+- Each reminder:  
+  `/users/1/habits/5/reminders/2/`
+- Each tracking entry:  
+  `/users/1/habits/5/trackings/3/`
+
+## Uniform Interface
+
+The API follows REST principles by using HTTP methods with resources.
+
+### GET
+- Retrieves a representation of a resource.
+**Example:**
+<pre>
+python
+def get(self, user, habit_id):
+    return habit.serialize(), 200
+</pre>
+
+
+### POST
+- Creates a new resource within a collection.
+**Example:**
+<pre>
+class UserCollection(Resource):
+
+    def get(self):
+        response_data = [user.serialize() for user in User.query.all()]
+        return response_data
+
+    def post(self):
+        if not request.json:
+            raise UnsupportedMediaType
+        try:
+            validate(request.json, User.json_schema())
+        except ValidationError as e:
+            raise BadRequest(description=str(e))
+
+        user = User()
+        ...
+        location = api.url_for(UserItem, user=user)
+        return Response(status=201, headers={"Location": location})
+
+</pre>
+
+### PUT
+- Update an existing resource.
+
+
+### DELETE
+- Delete anexisting resource.
+
+## Statelessness
+- Statelessness refers to the fact that the  server doesn't store client state.
+- Each request contains all necessary information to process it, and therefore sending the same request would give the same result.
+
+**Example:**
+The request `GET /users/1/habits/5/` contains all information to process it. The method `GET`, the user id `1`, and the habit id `5`. Sending the request more than once would result in the same response.
 
 ---
 
