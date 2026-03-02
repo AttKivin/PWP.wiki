@@ -278,9 +278,9 @@ The habit schema requires a `name` field and allows an optional `active` boolean
 
 The reminder schema requires a `reminded_time` string, which is further validated in the model to ensure it follows the `HH:MM` 24-hour format.
 
-The tracking schema requires a `log_time` field that follows the ISO 8601 `date-time` format.
+The tracking schema requires a `log_time` field that follows the ISO 8601 `date-time` format. These schemas provide a clear and strict contract for input validation and help catch invalid data before it is processed by the application.
 
-These schemas provide a clear and strict contract for input validation and help catch invalid data before it is processed by the application.
+
 ---
 
 ### Caching
