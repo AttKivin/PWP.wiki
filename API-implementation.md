@@ -278,7 +278,9 @@ Write a short rationale of how URL converters are used, including your thoughts 
 
 ---
 
-:pencil2: *Write your text here*
+We have four custom converters (UserConverter, HabitConverter, ReminderConverter, TrackingConverter), which are registered in the app factory. Each implements two functions. First is to_python(id), which queries db.session.get(Model, id) and raises 404 if not found. Second one to_url(obj), which return string(obj.id) All URL parameters user a converter. 
+
+Converters eliminate need for DB lookups and 404 checks from every resource method. It enables passing objects directly to url_for(). When a request arrives at /api/users/21/habits/8/reminders/4, Flask needs to run three converters, before knowing whether request is valid one. Converters do not check ownership. For example, request /api/users/3/habits/123/, where habit 123 will go through converter even thought it does not belong to user 3. Ownership of certain habit is called later inside resource method.
 
 ---
 
