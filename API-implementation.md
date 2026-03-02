@@ -190,8 +190,15 @@ The API follows REST principles by using HTTP methods with resources.
 **Example:**
 <pre>
 python
-def get(self, user, habit_id):
-    return habit.serialize(), 200
+class HabitItem(Resource):
+    """Resource for managing a single habit."""
+
+    @require_api_key
+    @cache.cached()
+    def get(self, user, habit):
+        """GET request"""
+        _check_habit_owner(user, habit)
+        return habit.serialize()
 </pre>
 
 
