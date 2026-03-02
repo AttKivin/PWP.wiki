@@ -192,11 +192,6 @@ def get(self, user, habit_id):
 **Example:**
 <pre>
 class UserCollection(Resource):
-
-    def get(self):
-        response_data = [user.serialize() for user in User.query.all()]
-        return response_data
-
     def post(self):
         if not request.json:
             raise UnsupportedMediaType
@@ -215,11 +210,13 @@ class UserCollection(Resource):
 </pre>
 
 ### PUT
-- Update an existing resource.
+- Updates an existing resource by replacing its data with the request body.
 
 
 ### DELETE
-- Delete anexisting resource.
+- Deletes an existing resource permanently.
+
+Each HTTP method is used according to its intended REST semantics, ensuring a correct and uniform interface.
 
 ## Statelessness
 - Statelessness refers to the fact that the server doesn't store client state.
