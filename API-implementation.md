@@ -278,8 +278,7 @@ The habit schema requires a `name` field and allows an optional `active` boolean
 
 The reminder schema requires `reminded_time` as a string, an additional validation is done in the model to enforce the `HH:MM` 24-hour format.
 
-The tracking schema requires `log_time` as a string with `date-time` format, and the model parses it to ensure it is a valid timestamp. 
-
+The tracking schema requires `log_time` as a string using the `date-time` format. The model then parses the value to ensure it represents a valid timestamp before storing it. 
 ---
 
 ### Caching
