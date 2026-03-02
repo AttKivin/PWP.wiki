@@ -270,8 +270,14 @@ Write a short description of your JSON schemas, including key decision making fo
 
 ---
 
-:pencil2: *Write your text here*
+We used JSON Schema to validate the request bodies for the main API resources: User, Habit, Reminder, and Tracking. Each schema defines the required fields, expected data types, and basic format constraints. All schemas set additionalProperties to false to prevent clients from sending extra or unexpected fields.
 
+The user schema requires first_name, last_name, and email as non-empty strings, with length limits applied. The email field uses the built-in email format to ensure a valid email structure.
+The habit schema requires a name field and allows an optional active boolean field to support partial updates.
+The reminder schema requires a reminded_time string, which is further validated in the model to ensure it follows HH:MM 24-hour format. 
+The tracking schema requires a log_time field that follows the ISO 8601 date-time format.
+
+These schemas provide a clear and strict contract for input validation and help catch invalid data before it is processed by the application.
 ---
 
 ### Caching
