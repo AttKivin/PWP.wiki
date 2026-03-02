@@ -165,5 +165,5 @@ For this section you can use a visual tool to generate a diagram. Be sure that t
 |Database ORM models|Abdulmomen Ghalkha|2| 
 |Seeding and Verification Script|Aleem Ud Din|3.5| 
 |Factoring the code|Atte Kiviniemi|1.5| 
-|||| 
+|Created the database diagram using Lucidchart|Hatem ElKharashy|2| 
 |||| 
