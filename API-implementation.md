@@ -230,12 +230,14 @@ The request `GET /users/1/habits/5/` contains all the information to process it.
 
 
 ## Connectedness
-The connectedness property means that resources provide links to related resources and allow the clients to navigate through the representations they recieve. So each response would include hyperlinks that provide guidance to clients on possible actions. 
-At the moment, our design doesn't fully support a connectedness property, but we try to mimic it by providing both:
+The connectedness property means that resources provide links to related resources and allow the clients to navigate through the representations they receive. So each response would include hyperlinks that provide guidance to clients on possible actions. 
+In our API, connectedness is achieved by:
+
+- Providing links to related resources in response representations (e.g. user responses include links to habits, and habit responses include links to reminders and tracking entries).
 - Hierarchical URI design, so resources are connected in a clear structure User->Habit->Reminder or Tracking.
 - Providing location headers when a new resource is created: `return Response(status=201, headers={"Location": location})`.
 
-However, we still don't employ hypermedia and hence following REST principles is still limited, but it is in our plan to utilize hypermedia in the next deliverable.
+While the API does not implement full action-driven hypermedia, it provides basic HATEOAS-style links that allow clients to discover and navigate related resources without hardcoding URIs.
 
 ---
 
