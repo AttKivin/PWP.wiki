@@ -342,13 +342,15 @@ At the moment, the API key is statically defined for simplicity. In a real-world
 
 :pencil: If you have use AI during this deliverable, explain what tool/s you have used and how. 
 
+ChatGPT has been used to provide a sketch of a plan to facilitate parallel work among the team members. Usually, this create an overhead in deciding the tasks and the sequence to carry out the work. In order to save time, we used ChatGPT to come up with a plan and distribute the workload among participants.
+
 ---
 
 # Resources allocation
 |**Task** | **Student**|**Estimated time**|
 |:------: |:----------:|:----------------:|
 |Implemented API Key authentication, JSON Schema validation for all resources, ORM models with relationships, serialization/deserialization, scripts(check_db/seed_db) and relevant Wiki Document Update|Aleem Ud Din|14-16 Hours| 
-|||| 
+|Implementing Resources and update the relevant API description and its REST elements|Abdulmomen Ghalkha|5| 
 |||| 
 |||| 
 
