@@ -351,8 +351,7 @@ ChatGPT has been used to provide a sketch of a plan to facilitate parallel work 
 |:------: |:----------:|:----------------:|
 |Implemented API Key authentication, JSON Schema validation for all resources, ORM models with relationships, serialization/deserialization, scripts(check_db/seed_db) and relevant Wiki Document Update|Aleem Ud Din|14-16 Hours| 
 |Implementing Resources and update the relevant API description and its REST elements|Abdulmomen Ghalkha|5| 
-|Restructured the repo to follow a proper project layout, worked on documenting and fixing warning to make
-sure the linting score passes the requirement, and wrote tests for the project.|Hatem ElKharashy|7| 
+|Restructured the repo to follow a proper project layout, worked on documenting and fixing warning to make sure the linting score passes the requirement, and wrote tests for the project.|Hatem ElKharashy|7| 
 |||| 
 
 
