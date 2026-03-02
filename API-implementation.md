@@ -58,11 +58,11 @@ A list of all resourcess. Each resource should include its URL, a short descript
 | UserCollection       | `/users/`                                                                    | Collection of all users. Allows listing users and creating a new user. | GET, POST               | Yes         |
 | UserItem             | `/users/<user:user>/`                                                         | A single user resource. Allows retrieving, updating, and deleting a user. | GET, PUT, DELETE        | Yes         |
 | HabitCollection      | `/users/<user:user>/habits/`                                                  | Collection of habits belonging to a specific user.                | GET, POST               | Yes         |
-| HabitItem            | `/users/<user:user>/habits/<int:habit_id>/`                                  | A single habit belonging to a specific user.                      | GET, PUT, DELETE        | Yes  |
-| ReminderCollection   | `/users/<user:user>/habits/<int:habit_id>/reminders/`                        | Collection of reminders belonging to a specific habit.            | GET, POST               | Yes         |
-| ReminderItem         | `/users/<user:user>/habits/<int:habit_id>/reminders/<int:reminder_id>/`      | A single reminder belonging to a specific habit.                  | GET, PUT, DELETE        | Yes         |
-| TrackingCollection   | `/users/<user:user>/habits/<int:habit_id>/tracking/`                         | Collection of tracking entries belonging to a specific habit.     | GET, POST               | Yes         |
-| TrackingItem         | `/users/<user:user>/habits/<int:habit_id>/trackings/<int:tracking_id>/`      | A single tracking entry belonging to a specific habit.            | GET, PUT, DELETE        | Yes         |
+| HabitItem            | `/users/<user:user>/habits/<habit:habit>/`                                  | A single habit belonging to a specific user.                      | GET, PUT, DELETE        | Yes  |
+| ReminderCollection   | `/users/<user:user>/habits/<habit:habit>/reminders/`                        | Collection of reminders belonging to a specific habit.            | GET, POST               | Yes         |
+| ReminderItem         | `/users/<user:user>/habits/<habit:habit>/reminders/<reminder:reminder>/`      | A single reminder belonging to a specific habit.                  | GET, PUT, DELETE        | Yes         |
+| TrackingCollection   | `/users/<user:user>/habits/<habit:habit>/tracking/`                         | Collection of tracking entries belonging to a specific habit.     | GET, POST               | Yes         |
+| TrackingItem         | `/users/<user:user>/habits/<habit:habit>/trackings/<tracking:tracking>/`      | A single tracking entry belonging to a specific habit.            | GET, PUT, DELETE        | Yes         |
 
 
 
