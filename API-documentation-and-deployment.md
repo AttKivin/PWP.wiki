@@ -87,6 +87,7 @@ For all resources you must cover:
 
 <bloquote>
 You must provide an architecture diagram of the system ready for production deployment, including all the different components as well as their connections.
+
 ![deployment_architecture](https://github.com/user-attachments/assets/b6fcb4c1-2a8b-4096-9f41-92722534fe33)
  
 
