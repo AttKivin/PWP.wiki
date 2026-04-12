@@ -186,14 +186,14 @@ You must deploy the Wep API in environment similar to the one proposed in Exerci
 
 ---
 
-:pencil: If you have use AI during this deliverable, explain what tool/s you have used and how. 
+:pencil: ChatGPT was used to improve sentence structure and correct grammatical errors.
 
 ---
 
 # Resources allocation
 |**Task** | **Student**|**Estimated time**|
 |:------: |:----------:|:----------------:|
-|||| 
+|Architecture Diagram + Tool Description| Aleem Ud Din| 3 Hours| 
 |||| 
 |||| 
 |||| 
