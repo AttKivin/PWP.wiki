@@ -118,7 +118,33 @@ List all components you are using and a description of the role and functionalit
 
 ---
 
-:pencil2: *Add your text here*
+:pencil2: Tools description
+
+The system follows a layered Web API architecture where a Client interacts with the API through HTTP requests. The API is deployed on a Virtual Machine (VPS) running Ubuntu 24.04 and consists of multiple components that together provide a reliable and production-ready service.
+
+**Client**
+The Client represents any Generic Client capable of sending an HTTP Request to the Web API. This includes a Browser, curl, or Postman. The Client interacts with the Resource through a URI and receives a Response containing a Resource Representation in JSON format.
+
+**NGINX (Web Server)**
+NGINX acts as the Web Server and Reverse Proxy. It receives incoming HTTP Requests from the Client and forwards them to the WSGI server. It also handles connection management and acts as the public Entry Point of the system. Using a Web Server improves security and performance compared to exposing the application directly.
+
+**Gunicorn (WSGI Server)**
+Gunicorn is a WSGI server that runs the Flask App. It implements the Web Server Gateway Interface (WSGI), which allows communication between the Web Server and the Python application. Gunicorn enables parallel processing by running multiple worker processes, improving the performance and scalability of the Web API.
+
+**Flask Application (Web API)**
+The Flask App implements the Web API and defines the Resource and Resource Representation returned to Clients. It contains the View Functions that handle Routing and process HTTP Methods such as GET and POST. The application follows the Uniform Interface constraint by exposing Resources via URIs and exchanging JSON representations.
+
+**SQLite Database (SQL Database)**
+SQLite is used as the SQL database for persistent data storage. The database stores Resource state in Tables consisting of Rows and Columns. The application interacts with the database through an ORM, which maps Model Classes to database Tables. Primary Keys uniquely identify Rows, and relationships between resources can be represented using Foreign Keys.
+
+**Supervisor (Process Control)**
+Supervisor is used as a Daemon process manager that ensures the Gunicorn process remains active. It automatically restarts the WSGI server if it stops, ensuring availability of the Web API without manual intervention.
+
+**Virtualenv (Environment Isolation)**
+Virtualenv provides an isolated Environment for Python dependencies. It ensures that required Framework libraries such as Flask and Gunicorn are installed without affecting system-wide packages.
+
+**VPS (Hostinger KVM 2)**
+The system is deployed on a Virtual Machine providing CPU, RAM and persistent storage. The VPS hosts all components of the Web API environment and allows the service to be accessible through the internet.
 
 ---
 
