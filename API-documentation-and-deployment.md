@@ -68,7 +68,7 @@ For all resources you must cover:
 ---
 
 
-:pencil2: <em>Put the link to your API documentation here</em>
+:pencil2: <em>http://72.62.119.73/apidocs/</em>
 
 
 ---
