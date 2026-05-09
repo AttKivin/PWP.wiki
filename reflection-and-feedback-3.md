@@ -47,7 +47,7 @@ You can get a maximum of 5 points after completing the Analysis and Reflection s
 
 
 
-:pencil2: *Write the name of the student that wrote this section*
+:pencil2: Atte Kiviniemi
 
 ---
 ## Future Work
@@ -67,7 +67,7 @@ Explain how you would improve your RESTful API and your client application. Try 
 
 
 
-:pencil2: *Write here your text*
+:pencil2: For the API, stronger authentication and authorization would be needed impovement. Right now our API has a simple API key. Also for production our API would need user authentication. For the client application, I would improve the dashboard. I would add better progress visualization. 
 
 ---
 
@@ -87,7 +87,7 @@ Discuss in this section the things that you would have done differently if you s
 ---
 
 
-:pencil2: *Write here your text*
+:pencil2: If I started to make this project again, I would make clearer architecture and planning before coding. I would have start coding client part earlier so I do not need to rely so much on AI's visual choices for templates.
 
 ---
 
@@ -108,7 +108,7 @@ Comment where you encountered the main difficulties while doing your project wor
 
 ---
 
-:pencil2: *Write here your text*
+:pencil2:  The hardest part was integrating client behaviour based on API responses. The easiest part was implementing CRUD endpoints.
 
 ---
 
@@ -128,7 +128,7 @@ Make sincere comments about the course. How this course could be improved? What 
 
 ---
 
-:pencil2: *Write here your text*
+:pencil2: The course was practical and useful. I liked project-based learning, which should not be changed. Also, I liked that we had multiple meetings during the project.
 
 ---
 
