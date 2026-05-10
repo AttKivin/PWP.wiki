@@ -67,9 +67,7 @@ Explain how you would improve your RESTful API and your client application. Try 
 
 
 
-:pencil2: 
-
-I think I would work more on it's security as I think despite the fact API is working fine but authentication and autharization needed improvement. Adding better permission handling would make the API more secure and different users then will be able to manage their data more securely. 
+:pencil2: I think I would work more on it's security as I think despite the fact API is working fine but authentication and autharization needed improvement. Adding better permission handling would make the API more secure and different users then will be able to manage their data more securely. 
 ---
 
 ## Lessons learnt
@@ -88,9 +86,7 @@ Discuss in this section the things that you would have done differently if you s
 ---
 
 
-:pencil2:
-
-If I start this project again after the completion of PWP course, I would spend considerably more time in API structure planning. As we focused on making the endpoints work during each assignment and changed things during the course of the project but at the end of the project I realized that resources, relationships, and URL structure were not planned properly and should be designed carefully in the start. 
+:pencil2: If I start this project again after the completion of PWP course, I would spend considerably more time in API structure planning. As we focused on making the endpoints work during each assignment and changed things during the course of the project but at the end of the project I realized that resources, relationships, and URL structure were not planned properly and should be designed carefully in the start. 
 
 Another thing I would do differently is that I would like to improve the configuration management from the beginning.  Some values, i.e. API keys, URLS, paths should be stored in configuration files instead of being hardcoded. 
 
@@ -115,8 +111,7 @@ Comment where you encountered the main difficulties while doing your project wor
 
 ---
 
-:pencil2:
-Th easiest part of the project was intitially creating basic Flask routes and understanding how request and response work. Building of simple REST resources, returning JSON, and methods like GET/POST was easier. The difficult part of the projects was to connect all the pieces together, especially making the reminder service communicate correctly with the main Habit Tracker API using API keys. Deployment was also challenging because small mistakes in ports, base URLs, file names, or environment setup could stop the service from working. OpenAPI/YAML documentation was difficult too, because the documentation had to match the real API behavior exactly.
+:pencil2: Th easiest part of the project was intitially creating basic Flask routes and understanding how request and response work. Building of simple REST resources, returning JSON, and methods like GET/POST was easier. The difficult part of the projects was to connect all the pieces together, especially making the reminder service communicate correctly with the main Habit Tracker API using API keys. Deployment was also challenging because small mistakes in ports, base URLs, file names, or environment setup could stop the service from working. OpenAPI/YAML documentation was difficult too, because the documentation had to match the real API behavior exactly.
 
 ---
 
