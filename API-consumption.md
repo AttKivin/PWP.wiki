@@ -59,21 +59,21 @@ You must provide a description of the application. You must clarify which are th
 </details>
 
 ---
-:pencil2: HabitHub Client is browser-based Flask application for personal habit tracking. Its goal is to help users build routines through simple daily actions:
+:pencil2: HabitHub Client is browser-based application for personal habit tracking. Its goal is to help users build routines through simple daily actions:
 
-- Create Habit
+- Create Habits
 - Log once completed
 - Set reminders
-- Monitor consistency
+- Monitor consistency with streak, weekly, and monthly statistics
 
-A user would use this application because it provides a fast way to log your habits. Clear feedback and analytics of user's progress and consistency.
+A user would use this application because it provides a fast way to log your habits. Clear feedback and analytics of user's progress and consistency. 
 
 The RESTful API behind the client provides CRUD operations for:
 
-- Users
-- Habits
-- Reminders
-- Tracking logs
+- Users: Create account, read profile, update profile, delete account
+- Habits: Create, list, read, update, delete, active status, name
+- Reminders: create, list by habit, read, update, delete
+- Tracking logs: Create (log when habit is completed), list by habit, read, delete
 
 ---
 
