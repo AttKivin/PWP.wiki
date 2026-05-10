@@ -67,7 +67,7 @@ Explain how you would improve your RESTful API and your client application. Try 
 
 
 
-:pencil2: I believe I need to improve my understanding of how things are implemented in practice, especially in larger projects. I want to learn the best practices for developing business logic and designing APIs that follow the single responsibility principle. I also want to work more on deployment and authentication aspects of the project and go beyond the API keys.
+I believe I need to improve my understanding of how things are implemented in practice, especially in larger projects. I want to learn the best practices for developing business logic and designing APIs that follow the single responsibility principle. I also want to work more on deployment and authentication aspects of the project and go beyond the API keys.
 
 In addition, I would like to revisit the concepts used in the project and rebuild the system end‑to‑end on my own. This will help me refresh the ideas, deepen my understanding, and also practice implementing parts that were originally done by other teammates.
 
@@ -90,7 +90,7 @@ Discuss in this section the things that you would have done differently if you s
 ---
 
 
-:pencil2: I've faced some problems when doing the deployment, and I had to use Google Cloud to do the exercise. The reason is that I started a bit late doing the exercise, and hence I didn't have access to CSC services in time so I would start working early and try different deployment options. I also would try mastering the syntax and revise it, as I was facing issues remembering it every time before working on the project. Probably redoing the exercises or the project locally between the deliverables could help in mastering the syntax.
+I've faced some problems when doing the deployment, and I had to use Google Cloud to do the exercise. The reason is that I started a bit late doing the exercise, and hence I didn't have access to CSC services in time so I would start working early and try different deployment options. I also would try mastering the syntax and revise it, as I was facing issues remembering it every time before working on the project. Probably redoing the exercises or the project locally between the deliverables could help in mastering the syntax.
 
 ---
 
@@ -111,7 +111,7 @@ Comment where you encountered the main difficulties while doing your project wor
 
 ---
 
-:pencil2: The easiest part was understanding the logic behind the design of the API and implementing the models and the resources. However, the tough part was remembering the syntax and the exact steps to perform something, especially when trying to split the work into different files and follow the layout. The extra overhead required to connect all parts together needs to be understood and practiced, as most of the time I had to observe the flow in the SensorHub project. Also, the last two exercises were a bit tough, especially the last one. 
+The easiest part was understanding the logic behind the design of the API and implementing the models and the resources. However, the tough part was remembering the syntax and the exact steps to perform something, especially when trying to split the work into different files and follow the layout. The extra overhead required to connect all parts together needs to be understood and practiced, as most of the time I had to observe the flow in the SensorHub project. Also, the last two exercises were a bit tough, especially the last one. 
 
 ---
 
@@ -131,7 +131,7 @@ Make sincere comments about the course. How this course could be improved? What 
 
 ---
 
-:pencil2: The narration of the exercises is definitely very verbose and can sometimes be confusing. The writing could also be improved, as there are many typos and the flow itself is difficult to follow, especially in the last two exercises. It would also help if the exercise sessions were uploaded. 
+The narration of the exercises is definitely very verbose and can sometimes be confusing. The writing could also be improved, as there are many typos and the flow itself is difficult to follow, especially in the last two exercises. It would also help if the exercise sessions were uploaded. 
 
 ---
 
