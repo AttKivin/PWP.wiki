@@ -95,8 +95,58 @@ Provide a use case diagram of your application. For each case, specify which is 
 
 ## Use case diagram
 
+## Use case diagram
 
+```mermaid
+flowchart LR
+    U([User])
 
+    subgraph Authentication
+        A1([Create account])
+        A2([Sign in])
+        A3([Sign out])
+    end
+
+    subgraph Dashboard
+        D1([View dashboard])
+        D2([Log habit completion])
+    end
+
+    subgraph Habits
+        H1([Create habit])
+        H2([Edit habit])
+        H3([Delete habit])
+        H4([Open reminders])
+    end
+
+    subgraph Reminders
+        R1([Create reminder])
+        R2([Edit reminder])
+        R3([Delete reminder])
+    end
+
+    subgraph Settings
+        S1([Open settings])
+        S2([Edit profile])
+        S3([Delete account])
+    end
+
+    U --> A1
+    U --> A2
+    U --> A3
+    U --> D1
+    U --> D2
+    U --> H1
+    U --> H2
+    U --> H3
+    U --> H4
+    U --> R1
+    U --> R2
+    U --> R3
+    U --> S1
+    U --> S2
+    U --> S3
+```
 **API resources for the use cases**
 
 - Create account -> `/users`
