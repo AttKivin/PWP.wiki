@@ -197,7 +197,13 @@ You must provide a description of the service. You must clarify which are the go
 
 ---
 
-:pencil2: *Write your description here*
+:pencil2: The auxiliary service is a Reminder Service for the Habit Tracker API. Its goal is to automatically check habit reminder times and notify when a habit reminder should be triggered.
+
+The service runs as a separate Flask application on port 5001. It uses APScheduler to run a background task every 30 seconds. During each task, it sends HTTP requests to the main Habit Tracker API using an API key. First, it retrieves all users from /api/users/. Then, for each user, it follows the habit link from the API response and retrieves that user’s habits.
+
+The service compares each habit’s reminder_time with the current time. If the times match, it prints a reminder message containing the habit name and the user’s email address.
+
+The client application does not directly communicate with this service. The client manages users and habits through the main API, while the reminder service works independently in the background by consuming data from the API. This keeps scheduled reminder checking separate from the main API request handling.
 
 ---
 
