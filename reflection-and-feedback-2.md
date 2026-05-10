@@ -68,6 +68,7 @@ Explain how you would improve your RESTful API and your client application. Try 
 
 
 :pencil2: 
+
 I think I would work more on it's security as I think despite the fact API is working fine but authentication and autharization needed improvement. Adding better permission handling would make the API more secure and different users then will be able to manage their data more securely. 
 ---
 
@@ -88,7 +89,6 @@ Discuss in this section the things that you would have done differently if you s
 
 
 :pencil2:
-## Lessons learnt
 
 If I start this project again after the completion of PWP course, I would spend considerably more time in API structure planning. As we focused on making the endpoints work during each assignment and changed things during the course of the project but at the end of the project I realized that resources, relationships, and URL structure were not planned properly and should be designed carefully in the start. 
 
