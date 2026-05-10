@@ -68,6 +68,7 @@ Explain how you would improve your RESTful API and your client application. Try 
 
 
 :pencil2: I think I would work more on it's security as I think despite the fact API is working fine but authentication and autharization needed improvement. Adding better permission handling would make the API more secure and different users then will be able to manage their data more securely. 
+
 ---
 
 ## Lessons learnt
@@ -111,7 +112,9 @@ Comment where you encountered the main difficulties while doing your project wor
 
 ---
 
+
 :pencil2: Th easiest part of the project was intitially creating basic Flask routes and understanding how request and response work. Building of simple REST resources, returning JSON, and methods like GET/POST was easier. The difficult part of the projects was to connect all the pieces together, especially making the reminder service communicate correctly with the main Habit Tracker API using API keys. Deployment was also challenging because small mistakes in ports, base URLs, file names, or environment setup could stop the service from working. OpenAPI/YAML documentation was difficult too, because the documentation had to match the real API behavior exactly.
+
 
 ---
 
@@ -133,6 +136,7 @@ Make sincere comments about the course. How this course could be improved? What 
 
 :pencil2: 
 The course was useful as it gave me practical experience to work with Flask, REST APIs, documentation, deployment, and API clients. One improvement would be that there should be clearly defined responsibilities of each team member while forming the group, so the work is easier to manage. I really like to work on the hands-on exercises and i think it should not be changed as it helped me a lot while implementing the team project. 
+
 ---
 
 # Use of AI
