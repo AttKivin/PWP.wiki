@@ -95,13 +95,7 @@ This section is important because it outlines the concepts that you will later i
 
 :pencil2:
 
-The tracker API will allow the user to create an account through a mobile application, desktop application, or website. The user can enter details about themselves that make the profile identifiable. For example, the user can enter their first name, last name, age, etc. 
-
-The tracker interface will allow the user to create a tracker for a habit, and the API will then save all the information about that tracker. Among this information is the name of the habit, an icon, a due date, and a description. The API will then notify the user before the due date, and when the user marks the habit as done for that day, the habit tracker will increment the counter by one. If the user failed to complete their goal for that day, the tracker will reset. 
-
-A user can create a habit from scratch or choose from a preset of habit trackers. Those presets can be helpful because it allows the API to provide more customization and tracking for the user. For example, a preset for step counter or water consumption can be provided by the API to the user, which will allow the API to fetch the step count from the user’s tracking devices or split the water consumption into smaller portions per day (Glasses of x amount of mL). 
-
-The habit tracker API can have a reward system to motivate the user to stick to their habits. For example, grant a medal for following the same habit for x number of days, drinking a certain amount of water, completing x number of steps per week or month. Moreover, to motivate the user, the API can allow profile sharing between different users. For example, a user can add another user as a friend, and they can share their goals and accomplishments together. 
+The API allows the creation of habits. A habit is owned by a user, has a name, and has a set of zero or more reminders, and set of zero or more tracking. A user can create an account, with first name, last name, and an email then they can create, or delete one or more habits and reminders. A user can log a habit when it is done and a created reminder can be tracked to remind the user when the habit is due.
 
 <img width="1356" height="630" alt="Screenshot 2026-01-26 at 20 21 27" src="https://github.com/user-attachments/assets/c82ea959-da85-47e1-8317-60fb84abb105" />
 
