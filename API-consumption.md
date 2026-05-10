@@ -167,12 +167,6 @@ Draw the screen workflow of your client (show the possible screens that you can 
 </details>
 
 ---
-Login:
-<img width="1902" height="891" alt="kuva" src="https://github.com/user-attachments/assets/6db6c37d-78de-44c2-aa93-78fcd7f8a254" />
-Dashboard:
-<img width="1895" height="896" alt="kuva" src="https://github.com/user-attachments/assets/7fa35e26-1dc9-499b-8aa6-5a2a1dfef424" />
-Habits:
-<img width="1887" height="867" alt="kuva" src="https://github.com/user-attachments/assets/065cca8f-c64c-4168-9fdd-51b2e091d249" />
 
 
 ---
