@@ -252,6 +252,14 @@ flowchart TD
 
 ---
 
+Login page:
+<img width="1907" height="892" alt="kuva" src="https://github.com/user-attachments/assets/2cdeebca-174b-4a61-b0c3-9b09a267f9fb" />
+
+Dashboard page:
+<img width="1897" height="892" alt="kuva" src="https://github.com/user-attachments/assets/bc78197e-94e0-48a5-bae1-4c5de151d23f" />
+
+Habits page:
+<img width="1880" height="882" alt="kuva" src="https://github.com/user-attachments/assets/c526822d-8bc9-4e8a-a396-8f642de940a3" />
 
 ---
 
