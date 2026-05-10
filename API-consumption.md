@@ -220,10 +220,12 @@ Provide a diagram that shows how the service communicates with other parts in th
 </bloquote>
 
 </details>
+<img width="1167" height="2934" alt="Flowchart drawio" src="https://github.com/user-attachments/assets/d9c1db4c-5a7a-4038-b46f-fde6303e6eb2" />
+
 
 ---
 
-:pencil2: *Put your diagram here*
+:pencil2: 
 
 ---
 ## Auxiliary service implementation
