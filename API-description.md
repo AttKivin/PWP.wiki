@@ -97,6 +97,8 @@ This section is important because it outlines the concepts that you will later i
 
 The API allows the creation of habits. A habit is owned by a user, has a name, and has a set of zero or more reminders, and set of zero or more tracking. A user can create an account, with first name, last name, and an email then they can create, or delete one or more habits and reminders. A user can log a habit when it is done and a created reminder can be tracked to remind the user when the habit is due.
 
+<img width="1356" height="630" alt="habithub_resource_hierarchy" src="https://github.com/user-attachments/assets/2353076b-3482-4020-b95e-ca3bb0ab18f6" />
+
 <img width="1356" height="630" alt="Screenshot 2026-01-26 at 20 21 27" src="https://github.com/user-attachments/assets/c82ea959-da85-47e1-8317-60fb84abb105" />
 
 ---
