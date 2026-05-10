@@ -67,7 +67,8 @@ Explain how you would improve your RESTful API and your client application. Try 
 
 
 
-:pencil2: I think I would work more on it's security as I think despite the fact API is working fine but authentication and autharization needed improvement. Adding better permission handling would make the API more secure and different users then will be able to manage their data more securely. 
+:pencil2: 
+I think I would work more on it's security as I think despite the fact API is working fine but authentication and autharization needed improvement. Adding better permission handling would make the API more secure and different users then will be able to manage their data more securely. 
 ---
 
 ## Lessons learnt
