@@ -404,7 +404,7 @@ Provide a diagram that shows how the service communicates with other parts in th
 
 ---
 
-:pencil: Used chatGPT 5.4 to generate code for the client. CSS files and html files were mostly fully generated with it with some fine tuning 
+:pencil: Used chatGPT 5.4 to generate code for the client. CSS and HTML files were mostly fully generated with it with some fine tuning. Use case diagram was made with help of ChatGPT 5.4 to add boxes
 
 ---
 
