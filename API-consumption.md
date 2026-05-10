@@ -346,14 +346,14 @@ Provide a diagram that shows how the service communicates with other parts in th
 
 ---
 
-:pencil: If you have use AI during this deliverable, explain what tool/s you have used and how. 
+:pencil: Used chatGPT 5.4 to generate code to client. CSS files and html files were mostly fully generated with it with some fine tuning 
 
 ---
 
 # Resources allocation
 |**Task** | **Student**|**Estimated time**|
 |:------: |:----------:|:----------------:|
-|||| 
+|Client implementation and writing wiki|Atte Kiviniemi|16h| 
 |||| 
 |||| 
 |||| 
