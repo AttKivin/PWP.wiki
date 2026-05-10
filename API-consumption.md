@@ -93,9 +93,24 @@ Provide a use case diagram of your application. For each case, specify which is 
 
 ---
 
+## Use case diagram
 
-:pencil2: *Draw your diagram here including a discussion of use cases*
 
+
+**API resources for the use cases**
+
+- Create account -> `/users`
+- Sign in -> `/users` collection is searched by email
+- View dashboard -> `/users/{userId}/habits`
+- Compute dashboard tracking metrics -> `/users/{userId}/habits/{habitId}/tracking`
+- Create habit -> `/users/{userId}/habits`
+- Edit or delete habit -> `/users/{userId}/habits/{habitId}`
+- Log habit completion -> `/users/{userId}/habits/{habitId}/tracking`
+- Open reminders of one habit -> `/users/{userId}/habits/{habitId}` and `/users/{userId}/habits/{habitId}/reminders`
+- Create reminder -> `/users/{userId}/habits/{habitId}/reminders`
+- Edit or delete reminder -> `/users/{userId}/habits/{habitId}/reminders/{reminderId}`
+- View or edit profile -> `/users/{userId}`
+- Delete account -> `/users/{userId}` after deleting nested reminders, tracking logs, and habits
 ---
 
 
@@ -115,7 +130,48 @@ Draw a diagram of the client layout. Students can use any software they want to 
 
 ---
 
-:pencil2: *Add your diagrams here*
+## GUI layout
+
+```mermaid
+flowchart TB
+    A[Browser window]
+
+    A --> B[Left sidebar]
+    A --> C[Main content]
+
+    B --> B1[HabitHub logo and tagline]
+    B --> B2[Dashboard navigation link]
+    B --> B3[Habits navigation link]
+    B --> B4[Settings navigation link]
+    B --> B5[Current user info]
+    B --> B6[Logout / switch user]
+
+    C --> C1[Flash message area]
+    C --> C2[Page header]
+    C --> C3[Cards and summary panels]
+    C --> C4[Forms]
+    C --> C5[Tables / lists]
+    C --> C6[Footer]
+```
+
+```mermaid
+flowchart TB
+    A[Login page]
+    A --> B[Brand section]
+    A --> C[Sign in card]
+    A --> D[Create account card]
+
+    B --> B1[HabitHub title]
+    B --> B2[Short app description]
+
+    C --> C1[Email input]
+    C --> C2[Sign in button]
+
+    D --> D1[First name input]
+    D --> D2[Last name input]
+    D --> D3[Email input]
+    D --> D4[Create account button]
+```
 
 ---
 
@@ -135,7 +191,35 @@ Draw the screen workflow of your client (show the possible screens that you can 
 
 ---
 
-:pencil2: *Add your diagrams here*
+## Screen workflow
+
+```mermaid
+flowchart TD
+    A[login.html] --> B[dashboard.html]
+
+    B --> C[habits.html]
+    B --> D[settings.html]
+
+    B --> E[Log habit completion]
+    E --> B
+
+    C --> C1[Create habit]
+    C --> C2[Edit habit]
+    C --> C3[Delete habit]
+    C --> F[reminders.html for selected habit]
+
+    F --> F1[Create reminder]
+    F --> F2[Edit reminder]
+    F --> F3[Delete reminder]
+    F --> C
+
+    D --> D1[Edit profile]
+    D --> D2[Delete account]
+    D --> A
+
+    C --> B
+    D --> B
+```
 
 ## Client implementation
 
