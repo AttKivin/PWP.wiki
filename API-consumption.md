@@ -413,6 +413,6 @@ Provide a diagram that shows how the service communicates with other parts in th
 |:------: |:----------:|:----------------:|
 |Client implementation and writing wiki|Atte Kiviniemi|16h| 
 |Aux Service Implmentation|Abdulmomen Ghalkha|2h| 
-|||| 
+|Aux Service Documentation including README.md|Aleem Ud Din|3h| 
 |||| 
 |||| 
