@@ -195,5 +195,5 @@ You must deploy the Wep API in environment similar to the one proposed in Exerci
 |:------: |:----------:|:----------------:|
 |Architecture Diagram + Tool Description| Aleem Ud Din| 3 Hours| 
 |API Documentation|Abdulmomen Ghalkha|4 Hours| 
-|||| 
+|Deployment on a Hostinger KVM|Hatem ElKharashy|5 hours| 
 |||| 
